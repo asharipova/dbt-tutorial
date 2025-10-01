@@ -1,0 +1,19 @@
+version: 2
+
+exposures:
+  - name: executive_dashboard
+    label: Executive Dashboard
+    type: dashboard
+    maturity: low
+    url: https://092ef5b2.us1a.app.preset.io/superset/dashboard/p/l6zn4mk5djD/
+    description: Executive Dashboard about Airbnb listings and hosts
+      
+
+    depends_on:
+      - ref('dim_listings_with_hosts')
+      - ref('mart_fullmoon_reviews')
+      - ref('fct_reviews')
+
+    owner:
+      name: Alina S.
+      email: dbtstudent@gmail.com
